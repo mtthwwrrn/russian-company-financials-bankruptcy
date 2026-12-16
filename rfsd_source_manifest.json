@@ -1,0 +1,191 @@
+{
+  "title": "Russian Company Financial Statements and Bankruptcy Cases",
+  "rfsd_source": "Russian Financial Statements Database (RFSD)",
+  "rfsd_version": "3.1.0",
+  "rfsd_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+  "rfsd_license": "CC-BY-4.0",
+  "rfsd_dataset_doi": "https://doi.org/10.5281/zenodo.14622208",
+  "rfsd_paper_doi": "https://doi.org/10.1038/s41597-025-05150-1",
+  "rfsd_authors": [
+    "Sergey Bondarkov",
+    "Victor Ledenev",
+    "Dmitriy Skougarevskiy"
+  ],
+  "rfsd_rows": 63308662,
+  "rfsd_columns_per_partition": 223,
+  "rfsd_bytes": 7698421535,
+  "rfsd_partitions": [
+    {
+      "year": 2011,
+      "filename": "rfsd_2011.parquet",
+      "rows": 5146635,
+      "columns": 223,
+      "bytes": 286156933,
+      "sha256": "70c60a68973b81a504a86607137434800658a19129a265ec98920402a0bec501",
+      "official_source_path": "RFSD/year=2011/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2011/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2011.parquet"
+    },
+    {
+      "year": 2012,
+      "filename": "rfsd_2012.parquet",
+      "rows": 5038483,
+      "columns": 223,
+      "bytes": 366391239,
+      "sha256": "d87c8d34d8799c6315f95651722ea17c6829a6ef0d84c3966f23f0706719b2db",
+      "official_source_path": "RFSD/year=2012/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2012/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2012.parquet"
+    },
+    {
+      "year": 2013,
+      "filename": "rfsd_2013.parquet",
+      "rows": 4923048,
+      "columns": 223,
+      "bytes": 452464560,
+      "sha256": "32362cc07507347f583844b14978bc5c63b6aab1b702c598df1f332182166023",
+      "official_source_path": "RFSD/year=2013/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2013/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2013.parquet"
+    },
+    {
+      "year": 2014,
+      "filename": "rfsd_2014.parquet",
+      "rows": 4908221,
+      "columns": 223,
+      "bytes": 524049741,
+      "sha256": "2afcf4a77b9918eb8271e2811e24351928508e66de0ea09df29b1f9fc34d223c",
+      "official_source_path": "RFSD/year=2014/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2014/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2014.parquet"
+    },
+    {
+      "year": 2015,
+      "filename": "rfsd_2015.parquet",
+      "rows": 4901756,
+      "columns": 223,
+      "bytes": 543025302,
+      "sha256": "3880da77bedede1c610fa5d01f24ad8e1a9374cfef4d3f9661b18b4fd3dcb8a1",
+      "official_source_path": "RFSD/year=2015/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2015/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2015.parquet"
+    },
+    {
+      "year": 2016,
+      "filename": "rfsd_2016.parquet",
+      "rows": 5047775,
+      "columns": 223,
+      "bytes": 554613885,
+      "sha256": "d26ccad2bc0fb6af20a93367fa8b36a2cb5b7dd2d3939d24f80c9324a32ecedd",
+      "official_source_path": "RFSD/year=2016/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2016/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2016.parquet"
+    },
+    {
+      "year": 2017,
+      "filename": "rfsd_2017.parquet",
+      "rows": 4756003,
+      "columns": 223,
+      "bytes": 556609925,
+      "sha256": "8e6a506b0040ce1ff1c58f878f972ffbcaa371b34fddc898e928c3ede0417043",
+      "official_source_path": "RFSD/year=2017/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2017/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2017.parquet"
+    },
+    {
+      "year": 2018,
+      "filename": "rfsd_2018.parquet",
+      "rows": 4494239,
+      "columns": 223,
+      "bytes": 555291548,
+      "sha256": "5ad3c80caa998985711e2f0cccc081b68926287f06352c72f468a2aacc05e35b",
+      "official_source_path": "RFSD/year=2018/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2018/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2018.parquet"
+    },
+    {
+      "year": 2019,
+      "filename": "rfsd_2019.parquet",
+      "rows": 4138474,
+      "columns": 223,
+      "bytes": 584368545,
+      "sha256": "e0447bd56f3a01f208ff4cafe0328613986b42933405dbc0265fd5e49d432f3b",
+      "official_source_path": "RFSD/year=2019/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2019/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2019.parquet"
+    },
+    {
+      "year": 2020,
+      "filename": "rfsd_2020.parquet",
+      "rows": 3714798,
+      "columns": 223,
+      "bytes": 561484446,
+      "sha256": "19dfbc03b3cd969349050c5ec2b04da1738d9387e162f06894ebea13aef14560",
+      "official_source_path": "RFSD/year=2020/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2020/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2020.parquet"
+    },
+    {
+      "year": 2021,
+      "filename": "rfsd_2021.parquet",
+      "rows": 3412469,
+      "columns": 223,
+      "bytes": 547323604,
+      "sha256": "9c19741d3c85428e79d5f9eedd08aa0422fedfef6bdc0a1c02b70e4d735e6f7f",
+      "official_source_path": "RFSD/year=2021/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2021/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2021.parquet"
+    },
+    {
+      "year": 2022,
+      "filename": "rfsd_2022.parquet",
+      "rows": 3264713,
+      "columns": 223,
+      "bytes": 544123473,
+      "sha256": "c46ea7a8f7a6a39e14769684815d11c386546492e929d888f24b2fdf2016b3ab",
+      "official_source_path": "RFSD/year=2022/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2022/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2022.parquet"
+    },
+    {
+      "year": 2023,
+      "filename": "rfsd_2023.parquet",
+      "rows": 3222892,
+      "columns": 223,
+      "bytes": 543814694,
+      "sha256": "25bd0b729b95f66a172507d7f5c235423779c2eed09efd992e11478f4d492beb",
+      "official_source_path": "RFSD/year=2023/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2023/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2023.parquet"
+    },
+    {
+      "year": 2024,
+      "filename": "rfsd_2024.parquet",
+      "rows": 3195978,
+      "columns": 223,
+      "bytes": 545012309,
+      "sha256": "c1537cab18e957d77511de7ab924d17836d21f85383183175fd4d1753634ccd9",
+      "official_source_path": "RFSD/year=2024/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2024/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2024.parquet"
+    },
+    {
+      "year": 2025,
+      "filename": "rfsd_2025.parquet",
+      "rows": 3143178,
+      "columns": 223,
+      "bytes": 533691331,
+      "sha256": "e26b5f7b1e3739c3c16ef80d9141d78e9020f77b4f642da43690db7dcc8de84a",
+      "official_source_path": "RFSD/year=2025/part-0.parquet",
+      "official_source_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2025/part-0.parquet",
+      "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2025.parquet"
+    }
+  ],
+  "efrsb_case_lookup": {
+    "filename": "efrsb_case_lookup.parquet",
+    "asset_url": "https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/efrsb_case_lookup.parquet",
+    "rows": 198261,
+    "bytes": 6161707,
+    "sha256": "64fdcd28ac69dfe1da6c9c2d766826ce305a718f09b577b899e3b0e8fcf7dbe4"
+  }
+}

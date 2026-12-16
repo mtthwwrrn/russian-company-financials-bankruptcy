@@ -1,0 +1,1158 @@
+{
+  "rfsd": {
+    "fields": [
+      {
+        "name": "inn",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "eligible",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "exemption_criteria",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "filed",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "financial",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "simplified",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1100",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1105",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1110",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1120",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1130",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1140",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1150",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1160",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1170",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1180",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1190",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1200",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1210",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1215",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1220",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1230",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1240",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1250",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1260",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1300",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1310",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1320",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1330",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1340",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1350",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1360",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1370",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1400",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1410",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1420",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1430",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1450",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1500",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1510",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1520",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1530",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1540",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1550",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1600",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_1700",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2100",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2110",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2120",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2200",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2210",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2220",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2300",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2310",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2320",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2330",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2340",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2350",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2400",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2410",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2411",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2412",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2420",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2421",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2430",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2450",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2460",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2500",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2510",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2520",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2530",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2900",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_2910",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3100",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3101",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3110",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3120",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3200",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3201",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3210",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3211",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3212",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3213",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3214",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3215",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3216",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_321x",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3220",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3221",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3222",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3223",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3224",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3225",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3226",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3227",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_322x",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3230",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3240",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3250",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3300",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3310",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3311",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3312",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3313",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3314",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3315",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3316",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_331x",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3320",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3321",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3322",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3323",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3324",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3325",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3326",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3327",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_332x",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3330",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3340",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3400",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3401",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3402",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3410",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3411",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3412",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3420",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3421",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3422",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3500",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3501",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3502",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_3600",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4100",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4110",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4111",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4112",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4113",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4114",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4119",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_411x",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4120",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4121",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4122",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4123",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4124",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4129",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_412x",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4200",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4210",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4211",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4212",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4213",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4214",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4219",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_421x",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4220",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4221",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4222",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4223",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4224",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4229",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_422x",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4300",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4310",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4311",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4312",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4313",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4314",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4319",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_431x",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4320",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4321",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4322",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4323",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4329",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_432x",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4400",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4450",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4490",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_4500",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6100",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6200",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6210",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6215",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6220",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6230",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6240",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6250",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6300",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6310",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6311",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6312",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6313",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6320",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6321",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6322",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6323",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6324",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6325",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6326",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6330",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6350",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "line_6400",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "totals_adjustment",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "ogrn",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creation_date",
+        "arrow_type": "date32[day]",
+        "nullable": true
+      },
+      {
+        "name": "dissolution_date",
+        "arrow_type": "date32[day]",
+        "nullable": true
+      },
+      {
+        "name": "age",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "okved",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "okved_section",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "okpo",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "okopf",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "okogu",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "okfc",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "oktmo",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "region",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "region_taxcode",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "articulated",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "outlier",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "lon",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "lat",
+        "arrow_type": "double",
+        "nullable": true
+      },
+      {
+        "name": "geocoding_quality",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "imputed",
+        "arrow_type": "double",
+        "nullable": true
+      }
+    ],
+    "columns": 223,
+    "year_note": "The annual partition year is in the asset filename; no fields were added to the RFSD assets."
+  },
+  "efrsb_case_lookup": {
+    "fields": [
+      {
+        "name": "inn",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "efrsb_observed_case_year",
+        "arrow_type": "int16",
+        "nullable": true
+      },
+      {
+        "name": "efrsb_case_reference",
+        "arrow_type": "string",
+        "nullable": true
+      },
+      {
+        "name": "efrsb_record_id",
+        "arrow_type": "string",
+        "nullable": true
+      }
+    ],
+    "unique_non_null_key": "inn",
+    "rows": 198261,
+    "known_case_year": 184193,
+    "missing_case_year": 14068,
+    "year_note": "Minimum known case year in an EFRSB snapshot. Not a full case history or a court-confirmed bankruptcy date."
+  },
+  "optional_linkage": {
+    "method": "LEFT JOIN",
+    "key": "trimmed numeric ID padded to 10 digits",
+    "no_registry_match": "Unknown; null, not a negative label.",
+    "masked_efrsb_rows": "Omitted from lookup; untouched RFSD sources preserve all rows."
+  }
+}
