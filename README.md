@@ -18,27 +18,27 @@ Join on INN as text. Choose your features, labels and splits. An unmatched compa
 
 ## Файлы RFSD / RFSD files
 
-Все годы доступны ниже из закреплённой версии RFSD. Копии добавляются в [GitHub-релиз](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/tag/v1.0.0).
+Все годы доступны ниже из закреплённой версии RFSD. [GitHub](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/tag/v1.0.0): 15/15.
 
-All years are available from the pinned RFSD release below. Copies are being added to the [GitHub release](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/tag/v1.0.0).
+All years are available from the pinned RFSD release below. [GitHub](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/tag/v1.0.0): 15/15.
 
-| Year | Rows | Download |
-| ---: | ---: | --- |
-| 2011 | 5146635 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2011/part-0.parquet) |
-| 2012 | 5038483 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2012/part-0.parquet) |
-| 2013 | 4923048 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2013/part-0.parquet) |
-| 2014 | 4908221 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2014/part-0.parquet) |
-| 2015 | 4901756 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2015/part-0.parquet) |
-| 2016 | 5047775 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2016/part-0.parquet) |
-| 2017 | 4756003 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2017/part-0.parquet) |
-| 2018 | 4494239 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2018/part-0.parquet) |
-| 2019 | 4138474 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2019/part-0.parquet) |
-| 2020 | 3714798 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2020/part-0.parquet) |
-| 2021 | 3412469 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2021/part-0.parquet) |
-| 2022 | 3264713 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2022/part-0.parquet) |
-| 2023 | 3222892 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2023/part-0.parquet) |
-| 2024 | 3195978 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2024/part-0.parquet) |
-| 2025 | 3143178 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2025/part-0.parquet) |
+| Year | Rows | Official source | GitHub mirror |
+| ---: | ---: | --- | --- |
+| 2011 | 5146635 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2011/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2011.parquet) |
+| 2012 | 5038483 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2012/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2012.parquet) |
+| 2013 | 4923048 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2013/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2013.parquet) |
+| 2014 | 4908221 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2014/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2014.parquet) |
+| 2015 | 4901756 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2015/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2015.parquet) |
+| 2016 | 5047775 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2016/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2016.parquet) |
+| 2017 | 4756003 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2017/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2017.parquet) |
+| 2018 | 4494239 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2018/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2018.parquet) |
+| 2019 | 4138474 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2019/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2019.parquet) |
+| 2020 | 3714798 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2020/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2020.parquet) |
+| 2021 | 3412469 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2021/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2021.parquet) |
+| 2022 | 3264713 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2022/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2022.parquet) |
+| 2023 | 3222892 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2023/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2023.parquet) |
+| 2024 | 3195978 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2024/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2024.parquet) |
+| 2025 | 3143178 | [Original Parquet](https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2025/part-0.parquet) | [Mirror Parquet](https://github.com/mtthwwrrn/russian-company-financials-bankruptcy/releases/download/v1.0.0/rfsd_2025.parquet) |
 
 [Полная схема / Schema](schema.json) · [Манифест файлов / Manifest](rfsd_source_manifest.json) · [SHA-256](SHA256SUMS)
 
